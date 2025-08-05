@@ -1,0 +1,138 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abdullah Winchester</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@600&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #1e1e1e, #3a3a3a);
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      height: 100vh;
+    }
+    .a4 {
+      width: 794px;
+      height: 1123px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+      padding: 40px;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.75);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    img.profile {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      margin-bottom: 20px;
+      object-fit: cover;
+      border: 5px solid #FFD700;
+      box-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+    }
+    h1 {
+      font-size: 28px;
+      color: #FFD700;
+      margin: 10px 0 5px 0;
+      white-space: nowrap;
+    }
+    p {
+      font-family: 'Cairo', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      margin: 5px 0 40px 0;
+      background: linear-gradient(to right, #FFD700, #FF8C00);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      white-space: nowrap;
+    }
+    .social-icons {
+      display: flex;
+      flex-direction: column; /* ترتيب عمودي */
+      align-items: center; /* نجعل الحاوية في المنتصف */
+      gap: 15px; /* مسافة بين العناصر */
+      width: 300px; /* عرض محدد أكبر */
+    }
+    .social-item {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start; /* الأيقونات على اليسار */
+      font-size: 20px;
+      color: white;
+      width: 100%;
+      padding: 10px 15px;
+      border: 2px solid #FFD700;
+      border-radius: 12px;
+      box-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
+      transition: 0.3s;
+      background: rgba(255, 215, 0, 0.1);
+    }
+    .social-item:hover {
+      background: rgba(255, 215, 0, 0.25);
+      box-shadow: 0 0 15px rgba(255, 215, 0, 0.9);
+    }
+    .social-item img {
+      width: 40px;
+      height: 40px;
+      margin-left: 20px; /* زيادة المسافة بين الأيقونة والنص */
+      flex-shrink: 0;
+    }
+    .social-item a {
+      text-decoration: none;
+      color: white;
+      transition: 0.3s;
+      white-space: nowrap;
+    }
+    .social-item a:hover {
+      color: #FFD700;
+    }
+  </style>
+</head>
+<body>
+  <div class="a4">
+    <!-- صورتك -->
+    <img
+      class="profile"
+      src="https://i.imgur.com/95CHu21.jpeg"
+      alt="Abdullah Winchester"
+    />
+
+    <!-- الاسم -->
+    <h1>Abdullah Winchester</h1>
+
+    <!-- العبارة -->
+    <p>خبير في مجال الايديت وطالب هندسة نفط</p>
+
+    <!-- أيقونات السوشال ميديا -->
+    <div class="social-icons">
+      <div class="social-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram" />
+        <a href="https://t.me/Engwiny" target="_blank">Engwiny</a>
+      </div>
+
+      <div class="social-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" />
+        <a href="https://www.instagram.com/winy.edit?igsh=NWk3N216M2F5MWY0" target="_blank">winy.edit</a>
+      </div>
+
+      <div class="social-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_(2019).png" alt="Facebook" />
+        <a href="https://www.facebook.com/winyedit?mibextid=ZbWKwL" target="_blank">عبدالله مازن</a>
+      </div>
+
+      <div class="social-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+        <a href="https://wa.me/9647779607811" target="_blank">07779607811</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
